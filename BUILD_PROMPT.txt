@@ -1,0 +1,25 @@
+Build Resume Screening Optimizer (complete, production-ready):
+
+## All Phases Sequentially
+1. Phase 1: Create /docs/PRD.md (features, user stories, success criteria)
+2. Phase 2: Create /docs/TRD.md (tech stack, API design, schema)
+3. Phase 3: Create /docs/ARCHITECTURE.md (folder structure, data flow)
+4. Phase 4: Build complete code in /src
+   - Backend: Express API with Claude integration
+   - Frontend: React app for upload + results
+   - Features: CV upload, JD parsing, auto-scoring, ranking
+5. Phase 5: Create /tests + /docs/QA_CHECKLIST.md
+
+## Tech Stack
+- Backend: Express.js, Node.js
+- Frontend: React + Vite
+- Claude API for scoring logic
+- File handling: CSV + PDF parsing
+
+## Key Features
+- CSV/PDF upload (multiple CVs)
+- Job description textarea
+- Claude auto-scores each CV against JD
+- Returns ranked list with scores + summaries
+
+Start Phase 1 now. Create each doc + code incrementally. Commit after each major phase. Ask if unclear.
